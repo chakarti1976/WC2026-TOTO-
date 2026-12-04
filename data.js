@@ -4163,7 +4163,7 @@ const WC_DATA = {
       "rank": 37
     }
   ],
-  "last_updated": "2026-12-03 11:41",
+  "last_updated": "2026-12-04 09:02",
   "total_pot": 3150,
   "tournament_name": "FIFA World Cup 2026"
 };
